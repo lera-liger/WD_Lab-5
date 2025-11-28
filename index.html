@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced Positioning Task</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        padding: 40px;
+    }
+
+    .box-static {
+        width: 150px;
+        height: 90px;
+        background: #c5e1eb;
+        border: none;
+        margin-bottom: 10px;
+    }
+
+    .box-relative-1 {
+        width: 160px;
+        height: 100px;
+        background: #b9f3b1;
+        position: relative;
+        top: 20px;
+        left: 30px;
+    }
+
+    .box-relative-2 {
+        width: 190px;
+        height: 130px;
+        background: #fac8ce;
+        position: relative;
+        top: -20px; 
+        left: 50px;
+        margin-bottom: 80px;
+    }
+
+    .container {
+        width: 520px;
+        height: 380px;
+        background: #d7d6d6;
+        position: relative;
+        margin-top: 40px;
+    }
+
+.box-absolute-1 {
+width: 160px;
+height: 120px;
+background: #ff8954;
+position: absolute;
+top: 60px; 
+left: 100px; 
+z-index: 5; 
+}
+
+    .box-absolute-2 {
+        width: 200px;
+        height: 140px;
+        background: #94007a;
+        position: absolute;
+        top: 160px;
+        left: 230px;
+    }
+
+    .box-absolute-3 {
+        width: 190px;
+        height: 120px;
+        background: #9bd5f0;
+        position:absolute;
+        top: 140px;
+        left: 140px;
+    }
+
+    /* Z-INDEX */
+    .box-zindex-1 {
+        width: 260px;
+        height: 230px;
+        background: #e58379;
+        position: absolute;
+        top: 80px;
+        left: 240px;
+        z-index: 5;
+    }
+
+    .box-zindex-2 {
+        width: 230px;
+        height: 200px;
+        background: #1da89d;
+        position: absolute;
+        top: 200px;
+        left: 310px;
+        z-index: 4;
+    }
+
+    .box-fixed-1 {
+        width: 150px;
+        height: 80px;
+        background: #fffa4c;
+        position: absolute; 
+        top: 10px; 
+        left: 440px;
+        text-align: left;
+        padding: 10px;
+        z-index: 3;
+    }
+
+    .box-fixed-2 {
+        width: 170px;
+        height: 120px;
+        background: #ffa600;
+        position: absolute; 
+        top: 900px; 
+        left: 40px;
+        padding: 10px;
+        z-index: 3;
+    }
+</style>
+</head>
+<body>
+    <div class="box-static">Static</div>
+    <div class="box-static">Static</div>
+
+    <div class="box-relative-1">Relative 1</div>
+    <div class="box-relative-2">Relative 2</div>
+
+    <div class="container">
+        <div class="box-absolute-1">Absolute 1</div>
+        <div class="box-absolute-2">Absolute 2</div>
+        <div class="box-absolute-3">Absolute 3</div>
+    </div>
+
+    <div class="box-zindex-1">Z-Index 5</div>
+    <div class="box-zindex-2">Z-Index 4</div>
+
+    <div class="box-fixed-1">Fixed Top-Right</div>
+    <div class="box-fixed-2">Fixed Bottom-Left</div>
+</body>
+</html>
